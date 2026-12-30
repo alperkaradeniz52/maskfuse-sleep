@@ -1,0 +1,7 @@
+# Data and generated outputs are not part of the repository
+boas/
+npz/
+results/
+*.pt
+__pycache__/
+*.pyc
