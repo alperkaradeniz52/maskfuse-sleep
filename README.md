@@ -79,6 +79,10 @@ The model was tested on one headband and in adults without serious illness. It u
 
 The code was written with the help of Claude (Anthropic), as declared in the article.
 
+## License
+
+The code and the saved predictions are released under the [MIT License](LICENSE). The BOAS dataset has its own CC0 license.
+
 ## Contact
 
 Alper Talha Karadeniz, alper.karadeniz@samsun.edu.tr, ORCID 0000-0003-4165-3932
